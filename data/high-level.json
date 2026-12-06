@@ -13,7 +13,8 @@
       "Java",
       "Go"
     ],
-    "explanation": "Python list comprehensions use an expression followed by for and in inside square brackets. range(5) produces integers from 0 to 4."
+    "explanation": "Python list comprehensions use an expression followed by for and in inside square brackets. range(5) produces integers from 0 to 4.",
+    "topic": "collections"
   },
   {
     "id": "high-2",
@@ -28,7 +29,8 @@
       "Kotlin",
       "Swift"
     ],
-    "explanation": "Java uses public static void main(String[] args) as a conventional entry point and System.out.println to print."
+    "explanation": "Java uses public static void main(String[] args) as a conventional entry point and System.out.println to print.",
+    "topic": "basics"
   },
   {
     "id": "high-3",
@@ -44,7 +46,8 @@
       "Dart",
       "Ruby"
     ],
-    "explanation": "Kotlin uses val for read-only variables and $name for string interpolation."
+    "explanation": "Kotlin uses val for read-only variables and $name for string interpolation.",
+    "topic": "variables"
   },
   {
     "id": "high-4",
@@ -59,7 +62,8 @@
       "Dart",
       "Go"
     ],
-    "explanation": "Swift uses let for constants and backslash-parentheses for string interpolation."
+    "explanation": "Swift uses let for constants and backslash-parentheses for string interpolation.",
+    "topic": "variables"
   },
   {
     "id": "high-5",
@@ -75,7 +79,8 @@
       "Lua",
       "Perl"
     ],
-    "explanation": "Ruby uses do/end blocks, pipe-delimited block parameters and the times method on integers."
+    "explanation": "Ruby uses do/end blocks, pipe-delimited block parameters and the times method on integers.",
+    "topic": "loops"
   },
   {
     "id": "high-6",
@@ -93,7 +98,8 @@
       "F#",
       "C++"
     ],
-    "explanation": "C# imports the System namespace with using and calls Console.WriteLine to print a line."
+    "explanation": "C# imports the System namespace with using and calls Console.WriteLine to print a line.",
+    "topic": "basics"
   },
   {
     "id": "high-7",
@@ -109,7 +115,8 @@
       "Java",
       "Zig"
     ],
-    "explanation": "Go uses package declarations, func for functions and fmt.Println for formatted output."
+    "explanation": "Go uses package declarations, func for functions and fmt.Println for formatted output.",
+    "topic": "basics"
   },
   {
     "id": "high-8",
@@ -124,7 +131,8 @@
       "Java",
       "Python"
     ],
-    "explanation": "Dart uses final for single-assignment variables and supports typed list literals with a type argument before the brackets."
+    "explanation": "Dart uses final for single-assignment variables and supports typed list literals with a type argument before the brackets.",
+    "topic": "collections"
   },
   {
     "id": "high-9",
@@ -139,7 +147,8 @@
       "Python",
       "Julia"
     ],
-    "explanation": "Lua uses local variables, tables and ipairs to iterate over sequential table entries."
+    "explanation": "Lua uses local variables, tables and ipairs to iterate over sequential table entries.",
+    "topic": "loops"
   },
   {
     "id": "high-10",
@@ -155,7 +164,8 @@
       "MATLAB",
       "Python"
     ],
-    "explanation": "R commonly uses the left arrow for assignment, c() to combine values into a vector and mean() for the average."
+    "explanation": "R commonly uses the left arrow for assignment, c() to combine values into a vector and mean() for the average.",
+    "topic": "collections"
   },
   {
     "id": "high-11",
@@ -171,7 +181,8 @@
       "F#",
       "Scala"
     ],
-    "explanation": "Haskell uses :: for type signatures, IO () for an action returning unit, and putStrLn for printing."
+    "explanation": "Haskell uses :: for type signatures, IO () for an action returning unit, and putStrLn for printing.",
+    "topic": "basics"
   },
   {
     "id": "high-12",
@@ -187,7 +198,8 @@
       "Ruby",
       "Scala"
     ],
-    "explanation": "Elixir uses fn ... end for anonymous functions and Enum.map to transform enumerable values."
+    "explanation": "Elixir uses fn ... end for anonymous functions and Enum.map to transform enumerable values.",
+    "topic": "functions"
   },
   {
     "id": "high-13",
@@ -203,7 +215,8 @@
       "Python",
       "Ruby"
     ],
-    "explanation": "Julia uses :: for type annotations, ^ for exponentiation and end to close function bodies."
+    "explanation": "Julia uses :: for type annotations, ^ for exponentiation and end to close function bodies.",
+    "topic": "functions"
   },
   {
     "id": "high-14",
@@ -219,7 +232,8 @@
       "Ruby",
       "Lua"
     ],
-    "explanation": "Perl uses @ for arrays, $ for scalar variables and my to declare lexical variables."
+    "explanation": "Perl uses @ for arrays, $ for scalar variables and my to declare lexical variables.",
+    "topic": "loops"
   },
   {
     "id": "high-15",
@@ -234,6 +248,251 @@
       "Java",
       "Swift"
     ],
-    "explanation": "Scala supports val declarations, List constructors and underscore shorthand for anonymous function parameters."
+    "explanation": "Scala supports val declarations, List constructors and underscore shorthand for anonymous function parameters.",
+    "topic": "collections"
+  },
+  {
+    "id": "high-16",
+    "language": "Python",
+    "aliases": [
+      "python",
+      "py"
+    ],
+    "topic": "variables",
+    "code": "name: str = 'Ada'\nage: int = 24\nprint(f'{name}: {age}')",
+    "options": [
+      "Python",
+      "Kotlin",
+      "Ruby",
+      "Java"
+    ],
+    "explanation": "Python supports variable type annotations and f-strings, which interpolate expressions inside braces."
+  },
+  {
+    "id": "high-17",
+    "language": "Python",
+    "aliases": [
+      "python",
+      "py"
+    ],
+    "topic": "functions",
+    "code": "def greet(name: str) -> str:\n    return f'Hello, {name}'",
+    "options": [
+      "Python",
+      "Swift",
+      "Ruby",
+      "JavaScript"
+    ],
+    "explanation": "Python declares functions with def, uses indentation for the body and supports return type annotations with ->."
+  },
+  {
+    "id": "high-18",
+    "language": "Python",
+    "aliases": [
+      "python",
+      "py"
+    ],
+    "topic": "loops",
+    "code": "for n in range(5):\n    if n % 2 == 0:\n        print(n)",
+    "options": [
+      "Python",
+      "Ruby",
+      "Go",
+      "Lua"
+    ],
+    "explanation": "Python uses colons and indentation to define loops and conditional blocks; range(5) yields 0 through 4."
+  },
+  {
+    "id": "high-19",
+    "language": "Java",
+    "aliases": [
+      "java"
+    ],
+    "topic": "classes",
+    "code": "record Point(int x, int y) {}\nPoint p = new Point(2, 3);",
+    "options": [
+      "Java",
+      "C#",
+      "Kotlin",
+      "Scala"
+    ],
+    "explanation": "Java records define compact data carriers with generated accessors, constructors and other methods. new constructs a Point."
+  },
+  {
+    "id": "high-20",
+    "language": "Kotlin",
+    "aliases": [
+      "kotlin",
+      "kt"
+    ],
+    "topic": "classes",
+    "code": "data class User(val name: String, val age: Int)",
+    "options": [
+      "Kotlin",
+      "Java",
+      "Swift",
+      "Dart"
+    ],
+    "explanation": "Kotlin data classes automatically generate useful methods such as equals and toString; val declares read-only properties."
+  },
+  {
+    "id": "high-21",
+    "language": "Swift",
+    "aliases": [
+      "swift"
+    ],
+    "topic": "functions",
+    "code": "func greet(_ name: String) -> String {\n    return \"Hi, \\(name)\"\n}",
+    "options": [
+      "Swift",
+      "Kotlin",
+      "Go",
+      "Rust"
+    ],
+    "explanation": "Swift uses func, an underscore to omit an external argument label, and -> for the return type."
+  },
+  {
+    "id": "high-22",
+    "language": "Ruby",
+    "aliases": [
+      "ruby",
+      "rb"
+    ],
+    "topic": "classes",
+    "code": "class Dog\n  def speak = 'woof'\nend",
+    "options": [
+      "Ruby",
+      "Python",
+      "PHP",
+      "Lua"
+    ],
+    "explanation": "Ruby uses class and end to define a class, and modern Ruby supports one-line method definitions with def and =."
+  },
+  {
+    "id": "high-23",
+    "language": "C#",
+    "aliases": [
+      "c#",
+      "cs",
+      "csharp",
+      "c sharp"
+    ],
+    "topic": "collections",
+    "code": "var evens = new[] { 1, 2, 3, 4 }\n    .Where(n => n % 2 == 0).ToList();",
+    "options": [
+      "C#",
+      "Java",
+      "Kotlin",
+      "Go"
+    ],
+    "explanation": "C# supports implicitly typed arrays and LINQ methods such as Where and ToList, with => lambda syntax."
+  },
+  {
+    "id": "high-24",
+    "language": "Go",
+    "aliases": [
+      "go",
+      "golang"
+    ],
+    "topic": "loops",
+    "code": "for i := 0; i < 3; i++ {\n    fmt.Println(i)\n}",
+    "options": [
+      "Go",
+      "C",
+      "Rust",
+      "Java"
+    ],
+    "explanation": "Go uses := for short variable declarations and a for loop without required parentheses."
+  },
+  {
+    "id": "high-25",
+    "language": "Dart",
+    "aliases": [
+      "dart"
+    ],
+    "topic": "classes",
+    "code": "class User {\n  final String name;\n  User(this.name);\n}",
+    "options": [
+      "Dart",
+      "Java",
+      "Kotlin",
+      "C#"
+    ],
+    "explanation": "Dart constructors can initialize fields directly with this.name; final prevents reassignment."
+  },
+  {
+    "id": "high-26",
+    "language": "Erlang",
+    "aliases": [
+      "erlang",
+      "erl"
+    ],
+    "topic": "functions",
+    "code": "-module(math_demo).\n-export([square/1]).\nsquare(X) -> X * X.",
+    "options": [
+      "Erlang",
+      "Elixir",
+      "Haskell",
+      "Prolog"
+    ],
+    "explanation": "Erlang uses module attributes, function arity written as /1, uppercase variables, and periods to end definitions."
+  },
+  {
+    "id": "high-27",
+    "language": "OCaml",
+    "aliases": [
+      "ocaml",
+      "ml",
+      "f#",
+      "fs",
+      "fsharp",
+      "f sharp"
+    ],
+    "topic": "functions",
+    "code": "let rec sum = function\n  | [] -> 0\n  | x :: xs -> x + sum xs",
+    "options": [
+      "OCaml",
+      "Haskell",
+      "F#",
+      "Scala"
+    ],
+    "explanation": "OCaml uses let rec for recursion and pattern matching over empty lists and head-tail pairs. Similar syntax is also valid in F#."
+  },
+  {
+    "id": "high-28",
+    "language": "F#",
+    "aliases": [
+      "f#",
+      "fs",
+      "fsharp",
+      "f sharp"
+    ],
+    "topic": "collections",
+    "code": "[1..5]\n|> List.filter (fun x -> x % 2 = 0)\n|> List.sum",
+    "options": [
+      "F#",
+      "OCaml",
+      "C#",
+      "Haskell"
+    ],
+    "explanation": "F# supports list ranges, the pipeline operator |> and anonymous functions declared with fun."
+  },
+  {
+    "id": "high-29",
+    "language": "MATLAB",
+    "aliases": [
+      "matlab",
+      "octave",
+      "gnu octave"
+    ],
+    "topic": "collections",
+    "code": "A = [1 2; 3 4];\nB = A.^2;\ndisp(B)",
+    "options": [
+      "MATLAB",
+      "R",
+      "Julia",
+      "Python"
+    ],
+    "explanation": "MATLAB uses semicolons to separate matrix rows and .^ for element-wise exponentiation. GNU Octave accepts this syntax too."
   }
 ]
