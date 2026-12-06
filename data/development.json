@@ -1,0 +1,172 @@
+[
+  {
+    "id": "dev-1",
+    "language": "JavaScript",
+    "aliases": [
+      "javascript",
+      "js",
+      "ecmascript",
+      "typescript",
+      "ts"
+    ],
+    "code": "const greet = (name) => `Hello, ${name}`;\nconsole.log(greet('Ada'));",
+    "options": [
+      "JavaScript",
+      "Python",
+      "PHP",
+      "Ruby"
+    ],
+    "explanation": "JavaScript uses arrow functions and template literals with backticks and ${...} interpolation. This snippet is also valid TypeScript, which is accepted."
+  },
+  {
+    "id": "dev-2",
+    "language": "TypeScript",
+    "aliases": [
+      "typescript",
+      "ts"
+    ],
+    "code": "interface User {\n  name: string;\n}\nconst user: User = { name: 'Ada' };",
+    "options": [
+      "TypeScript",
+      "JavaScript",
+      "Java",
+      "Kotlin"
+    ],
+    "explanation": "TypeScript adds interfaces and static type annotations to JavaScript."
+  },
+  {
+    "id": "dev-3",
+    "language": "PHP",
+    "aliases": [
+      "php"
+    ],
+    "code": "<?php\n$name = 'Ada';\necho \"Hello, $name\";\n?>",
+    "options": [
+      "PHP",
+      "Perl",
+      "JavaScript",
+      "Ruby"
+    ],
+    "explanation": "PHP uses <?php tags, dollar-prefixed variables and echo to produce output."
+  },
+  {
+    "id": "dev-4",
+    "language": "HTML",
+    "aliases": [
+      "html",
+      "htm",
+      "html5"
+    ],
+    "code": "<article>\n  <h1>Hello</h1>\n  <p>Welcome to Lang Hunt.</p>\n</article>",
+    "options": [
+      "HTML",
+      "CSS",
+      "SQL",
+      "JavaScript"
+    ],
+    "explanation": "HTML is a markup language. Elements such as article, h1 and p describe document structure."
+  },
+  {
+    "id": "dev-5",
+    "language": "CSS",
+    "aliases": [
+      "css",
+      "css3",
+      "scss",
+      "less"
+    ],
+    "code": ".card {\n  display: flex;\n  gap: 1rem;\n  border-radius: 12px;\n}",
+    "options": [
+      "CSS",
+      "HTML",
+      "SQL",
+      "PHP"
+    ],
+    "explanation": "CSS styles elements with selectors and property-value declarations. This CSS is also valid in SCSS and Less, which are accepted."
+  },
+  {
+    "id": "dev-6",
+    "language": "SQL",
+    "aliases": [
+      "sql",
+      "structured query language"
+    ],
+    "code": "SELECT name, COUNT(*) AS total\nFROM users\nGROUP BY name\nORDER BY total DESC;",
+    "options": [
+      "SQL",
+      "Python",
+      "PHP",
+      "JavaScript"
+    ],
+    "explanation": "SQL uses SELECT, FROM, GROUP BY and ORDER BY to query and summarize relational data."
+  },
+  {
+    "id": "dev-7",
+    "language": "Bash",
+    "aliases": [
+      "bash",
+      "sh",
+      "shell",
+      "bash shell",
+      "shell script"
+    ],
+    "code": "for file in *.txt; do\n  echo \"$file\"\ndone",
+    "options": [
+      "Bash",
+      "Python",
+      "PowerShell",
+      "Ruby"
+    ],
+    "explanation": "Bash and other POSIX shells use for ... in ... do ... done loops and shell glob patterns."
+  },
+  {
+    "id": "dev-8",
+    "language": "PowerShell",
+    "aliases": [
+      "powershell",
+      "ps",
+      "ps1",
+      "pwsh"
+    ],
+    "code": "Get-ChildItem | Where-Object {\n  $_.Extension -eq '.txt'\n}",
+    "options": [
+      "PowerShell",
+      "Bash",
+      "Python",
+      "SQL"
+    ],
+    "explanation": "PowerShell uses verb-noun cmdlets, object pipelines, $_ for the current pipeline item and -eq for equality."
+  },
+  {
+    "id": "dev-9",
+    "language": "SCSS",
+    "aliases": [
+      "scss",
+      "sass"
+    ],
+    "code": "$brand: #0755a5;\n.button {\n  color: $brand;\n  &:hover { opacity: 0.8; }\n}",
+    "options": [
+      "SCSS",
+      "CSS",
+      "Less",
+      "HTML"
+    ],
+    "explanation": "SCSS is the CSS-like syntax of Sass, adding dollar-prefixed variables and nesting."
+  },
+  {
+    "id": "dev-10",
+    "language": "GraphQL",
+    "aliases": [
+      "graphql",
+      "gql"
+    ],
+    "code": "query {\n  user(id: 1) {\n    name\n  }\n}",
+    "options": [
+      "GraphQL",
+      "SQL",
+      "JSON",
+      "JavaScript"
+    ],
+    "explanation": "GraphQL queries specify fields and nested selections, so clients can request just the data they need."
+  }
+]
