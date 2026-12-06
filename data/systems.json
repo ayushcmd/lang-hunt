@@ -16,7 +16,8 @@
       "Rust",
       "Java"
     ],
-    "explanation": "C uses stdio.h and printf for standard output. This exact snippet is also valid C++, so C++ is accepted."
+    "explanation": "C uses stdio.h and printf for standard output. This exact snippet is also valid C++, so C++ is accepted.",
+    "topic": "basics"
   },
   {
     "id": "systems-2",
@@ -34,7 +35,8 @@
       "Rust",
       "Java"
     ],
-    "explanation": "C++ provides the iostream library and std::cout with the stream insertion operator <<."
+    "explanation": "C++ provides the iostream library and std::cout with the stream insertion operator <<.",
+    "topic": "basics"
   },
   {
     "id": "systems-3",
@@ -50,7 +52,8 @@
       "Zig",
       "Swift"
     ],
-    "explanation": "Rust uses fn for functions, let mut for mutable bindings and println! as a macro."
+    "explanation": "Rust uses fn for functions, let mut for mutable bindings and println! as a macro.",
+    "topic": "variables"
   },
   {
     "id": "systems-4",
@@ -70,7 +73,8 @@
       "Zig",
       "Rust"
     ],
-    "explanation": "This is x86 assembly in NASM-style syntax, using registers such as eax and instructions like mov and xor."
+    "explanation": "This is x86 assembly in NASM-style syntax, using registers such as eax and instructions like mov and xor.",
+    "topic": "memory"
   },
   {
     "id": "systems-5",
@@ -85,7 +89,8 @@
       "Go",
       "C++"
     ],
-    "explanation": "Zig uses @import as a built-in function, pub fn for public functions and .{} for an empty tuple-like argument list."
+    "explanation": "Zig uses @import as a built-in function, pub fn for public functions and .{} for an empty tuple-like argument list.",
+    "topic": "basics"
   },
   {
     "id": "systems-6",
@@ -102,7 +107,8 @@
       "Pascal",
       "COBOL"
     ],
-    "explanation": "Fortran supports program/end program blocks, implicit none and list-directed output using print *."
+    "explanation": "Fortran supports program/end program blocks, implicit none and list-directed output using print *.",
+    "topic": "basics"
   },
   {
     "id": "systems-7",
@@ -117,7 +123,8 @@
       "C++",
       "Rust"
     ],
-    "explanation": "Ada uses with and use clauses for packages and procedure bodies introduced with is and begin."
+    "explanation": "Ada uses with and use clauses for packages and procedure bodies introduced with is and begin.",
+    "topic": "basics"
   },
   {
     "id": "systems-8",
@@ -134,6 +141,153 @@
       "Rust",
       "Go"
     ],
-    "explanation": "D imports std.stdio and uses writeln to print a line."
+    "explanation": "D imports std.stdio and uses writeln to print a line.",
+    "topic": "basics"
+  },
+  {
+    "id": "systems-9",
+    "language": "C",
+    "aliases": [
+      "c",
+      "c language",
+      "c++",
+      "cpp",
+      "cplusplus"
+    ],
+    "topic": "memory",
+    "code": "#include <stdlib.h>\nint *p = (int *)malloc(sizeof(int));\nif (p) { *p = 42; free(p); }",
+    "options": [
+      "C",
+      "Rust",
+      "Go",
+      "Swift"
+    ],
+    "explanation": "C uses malloc and free for manual heap allocation. This code also works inside a C++ function, so C++ is accepted."
+  },
+  {
+    "id": "systems-10",
+    "language": "C++",
+    "aliases": [
+      "c++",
+      "cpp",
+      "cplusplus",
+      "c plus plus"
+    ],
+    "topic": "classes",
+    "code": "class Counter {\npublic:\n    int value = 0;\n    void inc() { ++value; }\n};",
+    "options": [
+      "C++",
+      "Java",
+      "Rust",
+      "C#"
+    ],
+    "explanation": "C++ uses access labels such as public: and requires a semicolon after a class definition."
+  },
+  {
+    "id": "systems-11",
+    "language": "C++",
+    "aliases": [
+      "c++",
+      "cpp",
+      "cplusplus",
+      "c plus plus"
+    ],
+    "topic": "collections",
+    "code": "std::vector<int> nums{1, 2, 3};\nnums.push_back(4);",
+    "options": [
+      "C++",
+      "Rust",
+      "Go",
+      "Java"
+    ],
+    "explanation": "C++ uses the standard library vector template, namespace qualification with :: and push_back to append values."
+  },
+  {
+    "id": "systems-12",
+    "language": "Rust",
+    "aliases": [
+      "rust",
+      "rs"
+    ],
+    "topic": "memory",
+    "code": "let s = String::from(\"hello\");\nlet borrowed = &s;\nprintln!(\"{}\", borrowed);",
+    "options": [
+      "Rust",
+      "C++",
+      "Zig",
+      "Go"
+    ],
+    "explanation": "Rust uses references such as &s to borrow values without transferring ownership."
+  },
+  {
+    "id": "systems-13",
+    "language": "Rust",
+    "aliases": [
+      "rust",
+      "rs"
+    ],
+    "topic": "functions",
+    "code": "fn square(n: i32) -> i32 {\n    n * n\n}",
+    "options": [
+      "Rust",
+      "Swift",
+      "Go",
+      "Zig"
+    ],
+    "explanation": "Rust uses fn, explicit parameter and return types, and a final expression without a semicolon to return a value."
+  },
+  {
+    "id": "systems-14",
+    "language": "Zig",
+    "aliases": [
+      "zig"
+    ],
+    "topic": "memory",
+    "code": "const bytes = try allocator.alloc(u8, 16);\ndefer allocator.free(bytes);",
+    "options": [
+      "Zig",
+      "Rust",
+      "C",
+      "Go"
+    ],
+    "explanation": "Zig makes allocation explicit, uses try for error propagation, and defer to run cleanup at scope exit."
+  },
+  {
+    "id": "systems-15",
+    "language": "Assembly",
+    "aliases": [
+      "assembly",
+      "asm",
+      "assembly language",
+      "x86",
+      "x86 assembly",
+      "nasm"
+    ],
+    "topic": "loops",
+    "code": "mov ecx, 5\nagain:\n    dec ecx\n    jnz again",
+    "options": [
+      "Assembly",
+      "C",
+      "Rust",
+      "Zig"
+    ],
+    "explanation": "x86 assembly uses registers, labels, dec to decrement, and jnz to jump when the zero flag is clear."
+  },
+  {
+    "id": "systems-16",
+    "language": "Nim",
+    "aliases": [
+      "nim",
+      "nimlang"
+    ],
+    "topic": "functions",
+    "code": "proc square(x: int): int =\n  result = x * x",
+    "options": [
+      "Nim",
+      "Python",
+      "Pascal",
+      "Go"
+    ],
+    "explanation": "Nim uses proc for procedures and an implicit result variable for returning values."
   }
 ]
