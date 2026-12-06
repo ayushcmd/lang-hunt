@@ -1,0 +1,139 @@
+[
+  {
+    "id": "systems-1",
+    "language": "C",
+    "aliases": [
+      "c",
+      "c language",
+      "c++",
+      "cpp",
+      "cplusplus"
+    ],
+    "code": "#include <stdio.h>\nint main(void) {\n  printf(\"Hello\\n\");\n}",
+    "options": [
+      "C",
+      "Go",
+      "Rust",
+      "Java"
+    ],
+    "explanation": "C uses stdio.h and printf for standard output. This exact snippet is also valid C++, so C++ is accepted."
+  },
+  {
+    "id": "systems-2",
+    "language": "C++",
+    "aliases": [
+      "c++",
+      "cpp",
+      "cplusplus",
+      "c plus plus"
+    ],
+    "code": "#include <iostream>\nint main() {\n  std::cout << \"Hello\" << std::endl;\n}",
+    "options": [
+      "C++",
+      "C",
+      "Rust",
+      "Java"
+    ],
+    "explanation": "C++ provides the iostream library and std::cout with the stream insertion operator <<."
+  },
+  {
+    "id": "systems-3",
+    "language": "Rust",
+    "aliases": [
+      "rust",
+      "rs"
+    ],
+    "code": "fn main() {\n  let mut n = 0;\n  n += 1;\n  println!(\"{}\", n);\n}",
+    "options": [
+      "Rust",
+      "Go",
+      "Zig",
+      "Swift"
+    ],
+    "explanation": "Rust uses fn for functions, let mut for mutable bindings and println! as a macro."
+  },
+  {
+    "id": "systems-4",
+    "language": "Assembly",
+    "aliases": [
+      "assembly",
+      "asm",
+      "assembly language",
+      "x86",
+      "x86 assembly",
+      "nasm"
+    ],
+    "code": "section .text\nglobal _start\n_start:\n  mov eax, 1\n  xor ebx, ebx",
+    "options": [
+      "Assembly",
+      "C",
+      "Zig",
+      "Rust"
+    ],
+    "explanation": "This is x86 assembly in NASM-style syntax, using registers such as eax and instructions like mov and xor."
+  },
+  {
+    "id": "systems-5",
+    "language": "Zig",
+    "aliases": [
+      "zig"
+    ],
+    "code": "const std = @import(\"std\");\npub fn main() void {\n    std.debug.print(\"Hello\\n\", .{});\n}",
+    "options": [
+      "Zig",
+      "Rust",
+      "Go",
+      "C++"
+    ],
+    "explanation": "Zig uses @import as a built-in function, pub fn for public functions and .{} for an empty tuple-like argument list."
+  },
+  {
+    "id": "systems-6",
+    "language": "Fortran",
+    "aliases": [
+      "fortran",
+      "f90",
+      "f95"
+    ],
+    "code": "program hello\n  implicit none\n  print *, 'Hello'\nend program hello",
+    "options": [
+      "Fortran",
+      "C",
+      "Pascal",
+      "COBOL"
+    ],
+    "explanation": "Fortran supports program/end program blocks, implicit none and list-directed output using print *."
+  },
+  {
+    "id": "systems-7",
+    "language": "Ada",
+    "aliases": [
+      "ada"
+    ],
+    "code": "with Ada.Text_IO; use Ada.Text_IO;\nprocedure Hello is\nbegin\n  Put_Line(\"Hello\");\nend Hello;",
+    "options": [
+      "Ada",
+      "Pascal",
+      "C++",
+      "Rust"
+    ],
+    "explanation": "Ada uses with and use clauses for packages and procedure bodies introduced with is and begin."
+  },
+  {
+    "id": "systems-8",
+    "language": "D",
+    "aliases": [
+      "d",
+      "dlang",
+      "d language"
+    ],
+    "code": "import std.stdio;\nvoid main() {\n  writeln(\"Hello\");\n}",
+    "options": [
+      "D",
+      "C++",
+      "Rust",
+      "Go"
+    ],
+    "explanation": "D imports std.stdio and uses writeln to print a line."
+  }
+]
