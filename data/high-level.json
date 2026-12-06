@@ -453,7 +453,7 @@
     "options": [
       "OCaml",
       "Haskell",
-      "F#",
+      "Erlang",
       "Scala"
     ],
     "explanation": "OCaml uses let rec for recursion and pattern matching over empty lists and head-tail pairs. Similar syntax is also valid in F#."
