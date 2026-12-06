@@ -1,0 +1,239 @@
+[
+  {
+    "id": "high-1",
+    "language": "Python",
+    "aliases": [
+      "python",
+      "py"
+    ],
+    "code": "squares = [x ** 2 for x in range(5)]",
+    "options": [
+      "Python",
+      "Ruby",
+      "Java",
+      "Go"
+    ],
+    "explanation": "Python list comprehensions use an expression followed by for and in inside square brackets. range(5) produces integers from 0 to 4."
+  },
+  {
+    "id": "high-2",
+    "language": "Java",
+    "aliases": [
+      "java"
+    ],
+    "code": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello\");\n  }\n}",
+    "options": [
+      "Java",
+      "C#",
+      "Kotlin",
+      "Swift"
+    ],
+    "explanation": "Java uses public static void main(String[] args) as a conventional entry point and System.out.println to print."
+  },
+  {
+    "id": "high-3",
+    "language": "Kotlin",
+    "aliases": [
+      "kotlin",
+      "kt"
+    ],
+    "code": "val name = \"Ada\"\nprintln(\"Hello, $name\")",
+    "options": [
+      "Kotlin",
+      "Swift",
+      "Dart",
+      "Ruby"
+    ],
+    "explanation": "Kotlin uses val for read-only variables and $name for string interpolation."
+  },
+  {
+    "id": "high-4",
+    "language": "Swift",
+    "aliases": [
+      "swift"
+    ],
+    "code": "let name = \"Ada\"\nprint(\"Hello, \\(name)\")",
+    "options": [
+      "Swift",
+      "Kotlin",
+      "Dart",
+      "Go"
+    ],
+    "explanation": "Swift uses let for constants and backslash-parentheses for string interpolation."
+  },
+  {
+    "id": "high-5",
+    "language": "Ruby",
+    "aliases": [
+      "ruby",
+      "rb"
+    ],
+    "code": "3.times do |i|\n  puts i\nend",
+    "options": [
+      "Ruby",
+      "Python",
+      "Lua",
+      "Perl"
+    ],
+    "explanation": "Ruby uses do/end blocks, pipe-delimited block parameters and the times method on integers."
+  },
+  {
+    "id": "high-6",
+    "language": "C#",
+    "aliases": [
+      "c#",
+      "cs",
+      "csharp",
+      "c sharp"
+    ],
+    "code": "using System;\nConsole.WriteLine(\"Hello\");",
+    "options": [
+      "C#",
+      "Java",
+      "F#",
+      "C++"
+    ],
+    "explanation": "C# imports the System namespace with using and calls Console.WriteLine to print a line."
+  },
+  {
+    "id": "high-7",
+    "language": "Go",
+    "aliases": [
+      "go",
+      "golang"
+    ],
+    "code": "package main\nimport \"fmt\"\nfunc main() { fmt.Println(\"Hello\") }",
+    "options": [
+      "Go",
+      "Rust",
+      "Java",
+      "Zig"
+    ],
+    "explanation": "Go uses package declarations, func for functions and fmt.Println for formatted output."
+  },
+  {
+    "id": "high-8",
+    "language": "Dart",
+    "aliases": [
+      "dart"
+    ],
+    "code": "void main() {\n  final names = <String>['Ada', 'Linus'];\n  print(names);\n}",
+    "options": [
+      "Dart",
+      "Kotlin",
+      "Java",
+      "Python"
+    ],
+    "explanation": "Dart uses final for single-assignment variables and supports typed list literals with a type argument before the brackets."
+  },
+  {
+    "id": "high-9",
+    "language": "Lua",
+    "aliases": [
+      "lua"
+    ],
+    "code": "local t = {10, 20, 30}\nfor i, v in ipairs(t) do\n  print(i, v)\nend",
+    "options": [
+      "Lua",
+      "Ruby",
+      "Python",
+      "Julia"
+    ],
+    "explanation": "Lua uses local variables, tables and ipairs to iterate over sequential table entries."
+  },
+  {
+    "id": "high-10",
+    "language": "R",
+    "aliases": [
+      "r",
+      "r language"
+    ],
+    "code": "x <- c(1, 2, 3)\nmean(x)",
+    "options": [
+      "R",
+      "Julia",
+      "MATLAB",
+      "Python"
+    ],
+    "explanation": "R commonly uses the left arrow for assignment, c() to combine values into a vector and mean() for the average."
+  },
+  {
+    "id": "high-11",
+    "language": "Haskell",
+    "aliases": [
+      "haskell",
+      "hs"
+    ],
+    "code": "main :: IO ()\nmain = putStrLn \"Hello\"",
+    "options": [
+      "Haskell",
+      "OCaml",
+      "F#",
+      "Scala"
+    ],
+    "explanation": "Haskell uses :: for type signatures, IO () for an action returning unit, and putStrLn for printing."
+  },
+  {
+    "id": "high-12",
+    "language": "Elixir",
+    "aliases": [
+      "elixir",
+      "ex"
+    ],
+    "code": "Enum.map([1, 2, 3], fn x -> x * 2 end)",
+    "options": [
+      "Elixir",
+      "Erlang",
+      "Ruby",
+      "Scala"
+    ],
+    "explanation": "Elixir uses fn ... end for anonymous functions and Enum.map to transform enumerable values."
+  },
+  {
+    "id": "high-13",
+    "language": "Julia",
+    "aliases": [
+      "julia",
+      "jl"
+    ],
+    "code": "function square(x::Int)\n    return x^2\nend",
+    "options": [
+      "Julia",
+      "MATLAB",
+      "Python",
+      "Ruby"
+    ],
+    "explanation": "Julia uses :: for type annotations, ^ for exponentiation and end to close function bodies."
+  },
+  {
+    "id": "high-14",
+    "language": "Perl",
+    "aliases": [
+      "perl",
+      "pl"
+    ],
+    "code": "my @names = ('Ada', 'Linus');\nforeach my $name (@names) {\n    print \"$name\\n\";\n}",
+    "options": [
+      "Perl",
+      "PHP",
+      "Ruby",
+      "Lua"
+    ],
+    "explanation": "Perl uses @ for arrays, $ for scalar variables and my to declare lexical variables."
+  },
+  {
+    "id": "high-15",
+    "language": "Scala",
+    "aliases": [
+      "scala"
+    ],
+    "code": "val nums = List(1, 2, 3)\nval doubled = nums.map(_ * 2)",
+    "options": [
+      "Scala",
+      "Kotlin",
+      "Java",
+      "Swift"
+    ],
+    "explanation": "Scala supports val declarations, List constructors and underscore shorthand for anonymous function parameters."
+  }
+]
