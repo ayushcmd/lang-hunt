@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Guess the programming language from short code snippets.">
+  <title>Lang Hunt — Guess the language</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/game.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1 class="logo" aria-label="Lang Hunt"><span>L</span><span>a</span><span>n</span><span>g</span> <span>H</span><span>u</span><span>n</span><span>t</span></h1>
+      <p class="tagline">Guess the language.</p>
+    </header>
+    <section class="game" aria-label="Language guessing game">
+      <p id="status" class="status" role="status">Loading questions…</p>
+      <div id="round" hidden>
+        <div class="meta"><span id="category"></span><span id="progress"></span></div>
+        <div class="track" aria-hidden="true"><div id="bar"></div></div>
+        <pre><code id="snippet"></code></pre>
+        <form id="guess-form" autocomplete="off">
+          <label for="answer">Which language is this?</label>
+          <input id="answer" name="answer" placeholder="Enter language name" required maxlength="80" spellcheck="false" autocapitalize="off">
+          <div id="options" class="options" hidden aria-label="Hint choices"></div>
+          <button class="primary" type="submit">Submit answer</button>
+          <button id="hint" class="hint" type="button">Need a hint?</button>
+        </form>
+        <section id="feedback" hidden aria-live="polite">
+          <h2 id="result"></h2>
+          <p id="language" class="language"></p>
+          <p id="explanation"></p>
+          <button id="next" class="primary" type="button">Next question</button>
+        </section>
+      </div>
+      <section id="finished" hidden>
+        <h2>Hunt complete!</h2>
+        <p id="summary"></p>
+        <button id="restart" class="primary" type="button">Play again</button>
+      </section>
+      <noscript>Enable JavaScript to play Lang Hunt.</noscript>
+    </section>
+    <footer><a href="https://github.com/ayushcmd/lang-hunt">Open source on GitHub</a></footer>
+  </main>
+</body>
+</html>
