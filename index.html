@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#faf9f6">
   <meta name="description" content="Guess the programming language and learn its syntax through short code puzzles.">
   <title>Lang Hunt — Guess the language</title>
@@ -14,11 +14,6 @@
   <div class="app">
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Lang Hunt home"><span class="logo"><span>L</span><span>a</span><span>n</span><span>g</span> <span>H</span><span>u</span><span>n</span><span>t</span></span></a>
-      <nav aria-label="Main navigation">
-        <a href="#home" data-page="home" aria-current="page">Home</a>
-        <a href="#play" data-page="play">Learn &amp; Play</a>
-        <a href="#settings" data-page="settings">Settings</a>
-      </nav>
     </header>
     <main>
       <section id="home" class="page">
@@ -104,7 +99,7 @@
           <p>A free, lightweight educational game for recognizing programming languages, markup, styles and query syntax.</p>
           <dl class="details">
             <div><dt>Question bank</dt><dd id="about-count">Loading…</dd></div>
-            <div><dt>Version</dt><dd>0.2.0</dd></div>
+            <div><dt>Version</dt><dd>0.2.1</dd></div>
             <div><dt>Technology</dt><dd>HTML, CSS, JavaScript, JSON</dd></div>
             <div><dt>Hosting</dt><dd>GitHub Pages compatible</dd></div>
           </dl>
@@ -119,6 +114,20 @@
       </section>
       <noscript><p class="panel">Enable JavaScript to play Lang Hunt.</p></noscript>
     </main>
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <a href="#home" data-page="home" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="#play" data-page="play">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-12-4 14"/></svg>
+        <span>Learn &amp; Play</span>
+      </a>
+      <a href="#settings" data-page="settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.3 2h3.4l.6 2.6 2 .9 2.3-1.4 2.4 2.4-1.4 2.3.9 2 2.5.6v3.3l-2.5.6-.9 2 1.4 2.3-2.4 2.4-2.3-1.4-2 .9-.6 2.5h-3.4l-.6-2.5-2-.9-2.3 1.4-2.4-2.4 1.4-2.3-.9-2L1 14.7v-3.3l2.5-.6.9-2L3 6.5l2.4-2.4 2.3 1.4 2-.9z" transform="translate(.5 -1) scale(.96)"/><circle cx="12" cy="12" r="3"/></svg>
+        <span>Settings</span>
+      </a>
+    </nav>
     <footer>Lang Hunt · <a href="https://github.com/ayushcmd/lang-hunt">Source on GitHub</a></footer>
   </div>
 </body>
