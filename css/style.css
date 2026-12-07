@@ -24,12 +24,6 @@ h1 {font-size:clamp(1.5rem,4vw,2rem)} h2 {font-size:1.13rem}
 p,li {line-height:1.8;font-size:.91rem}
 .muted {color:var(--muted)} .small {font-size:.78rem}
 .panel {border:1px solid var(--border);background:var(--surface);border-radius:18px;padding:clamp(18px,4vw,30px);margin:0 0 16px}
-.hero {padding:clamp(24px,6vw,52px);text-align:center}
-.hero h1 {font-size:clamp(1.9rem,6vw,3.1rem);letter-spacing:-.045em}
-.hero p:not(.eyebrow) {max-width:480px;margin:14px auto 20px}
-.eyebrow {color:var(--purple);font-size:.76rem;margin:0 0 14px}
-.instructions ol {padding-left:22px;margin-bottom:0}
-.instructions li {padding:4px 0}
 button,input,select {font:inherit;color:inherit}
 button,select,.action {min-height:46px;border-radius:10px;padding:12px 15px}
 button {cursor:pointer}
@@ -153,3 +147,104 @@ html {scroll-padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
 .bottom-nav a:active {transform:scale(.96)}
 @media(max-width:340px) {.bottom-nav a {font-size:.63rem;padding-inline:3px}}
 @media(prefers-reduced-motion:reduce) {.bottom-nav a {transition:none}}
+
+/* Minimal home: the code illustration, one headline and one action. */
+:root {
+  --art-left:#e9e2f4;
+  --art-left-edge:#d8cbe9;
+  --art-right:#ddeff4;
+  --art-right-edge:#bbdde8;
+  --art-purple:#79449b;
+  --art-cyan:#187f98;
+  --art-blue:#0755a5;
+  --art-orange:#b95509;
+  --art-green:#33782b;
+  --art-ink:#364152;
+}
+:root[data-theme="dark"] {
+  --art-left:#30263f;
+  --art-left-edge:#514263;
+  --art-right:#1e3540;
+  --art-right-edge:#345968;
+  --art-purple:#d0b2f3;
+  --art-cyan:#79d8e9;
+  --art-blue:#8bbfff;
+  --art-orange:#ffa66b;
+  --art-green:#a8df90;
+  --art-ink:#d5e3f5;
+}
+:root[data-page="home"] .site-header {border-bottom:0;margin-bottom:0}
+:root[data-page="home"] footer {display:none}
+.home-hero {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  min-height:calc(100vh - 230px - env(safe-area-inset-bottom,0px));
+  min-height:calc(100svh - 230px - env(safe-area-inset-bottom,0px));
+  padding:clamp(16px,4vh,44px) 4px 20px;
+  gap:clamp(14px,2.5vh,22px);
+}
+.home-art {
+  display:block;
+  width:min(100%,400px);
+  height:auto;
+  overflow:visible;
+  margin:0 auto 4px;
+  pointer-events:none;
+}
+.home-art text {font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:500}
+.home-art rect {stroke-width:1}
+.art-back-left {fill:var(--art-left);stroke:var(--art-left-edge)}
+.art-back-right {fill:var(--art-right);stroke:var(--art-right-edge)}
+.art-front {fill:var(--surface);stroke:var(--border);filter:drop-shadow(0 5px 9px rgba(25,37,53,.09))}
+.art-purple {fill:var(--art-purple)}
+.art-cyan {fill:var(--art-cyan)}
+.art-blue {fill:var(--art-blue)}
+.art-orange {fill:var(--art-orange)}
+.art-green {fill:var(--art-green)}
+.art-ink {fill:var(--art-ink)}
+.art-question {fill:var(--accent);stroke:var(--bg);stroke-width:4}
+.home-art .art-question-text {fill:var(--accent-text);font-family:Comfortaa,system-ui,sans-serif;font-size:23px;font-weight:700}
+.home-hero h1 {
+  margin:0;
+  font-size:clamp(1.8rem,5.8vw,3.15rem);
+  line-height:1.25;
+  letter-spacing:-.045em;
+}
+.home-description {margin:0;color:var(--muted);font-size:clamp(.85rem,2.5vw,1rem);line-height:1.8}
+.home-start {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  min-height:52px;
+  min-width:200px;
+  border-radius:999px;
+  padding:14px 24px;
+}
+.home-start svg {width:18px;height:18px}
+.home-note {margin:0;color:var(--muted);font-size:.75rem}
+.how-to {margin:16px 0 8px;color:var(--ink);font-size:.86rem}
+.how-to summary {cursor:pointer;padding:8px 0;font-weight:700}
+.how-to summary:focus-visible {outline:3px solid var(--cyan);outline-offset:3px}
+.how-to ol {margin:6px 0 8px;padding-left:24px}
+@keyframes home-float {
+  0%,100% {transform:translateY(0)}
+  50% {transform:translateY(-5px)}
+}
+/* One short, non-looping animation; never animate for reduced-motion users. */
+@media(prefers-reduced-motion:no-preference) {
+  .art-float {animation:home-float 3.6s ease-in-out 1}
+  .art-float-right {animation-delay:.2s}
+  .art-float-front {animation-delay:.4s}
+}
+@media(max-height:650px) {
+  .home-hero {gap:12px;padding-top:10px}
+  .home-art {width:min(100%,310px)}
+}
+@media(max-width:340px) {
+  .home-hero h1 {font-size:1.65rem}
+  .home-description {font-size:.8rem}
+}
