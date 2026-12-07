@@ -17,22 +17,38 @@
     </header>
     <main>
       <section id="home" class="page">
-        <div class="panel hero">
-          <p class="eyebrow">A little puzzle for curious coders</p>
-          <h1>Read the code.<br>Guess the language.</h1>
-          <p>Explore programming languages one short snippet at a time. Recognize the syntax, make your guess and learn something new.</p>
-          <a class="primary action" href="#play">Start playing</a>
-          <p id="home-count" class="muted small"></p>
+        <div class="home-hero">
+          <svg class="home-art" viewBox="0 0 320 180" aria-hidden="true" focusable="false">
+            <g class="art-float art-float-left">
+              <g transform="rotate(-9 140 75)">
+                <rect class="art-back-left" x="35" y="24" width="210" height="111" rx="13"/>
+                <text class="art-purple" x="52" y="48">def greet(name):</text>
+                <text class="art-purple" x="65" y="66">return name</text>
+              </g>
+            </g>
+            <g class="art-float art-float-right">
+              <g transform="rotate(8 180 85)">
+                <rect class="art-back-right" x="80" y="34" width="208" height="112" rx="13"/>
+                <text class="art-cyan" x="116" y="60">console.log();</text>
+              </g>
+            </g>
+            <g class="art-float art-float-front">
+              <rect class="art-front" x="54" y="51" width="222" height="111" rx="13"/>
+              <circle cx="69" cy="65" r="3.2" fill="#e92532"/>
+              <circle cx="80" cy="65" r="3.2" fill="#ffb600"/>
+              <circle cx="91" cy="65" r="3.2" fill="#60b537"/>
+              <text x="72" y="93"><tspan class="art-purple">fn </tspan><tspan class="art-blue">main</tspan><tspan class="art-ink">() {</tspan></text>
+              <text x="85" y="113"><tspan class="art-orange">println!</tspan><tspan class="art-ink">(</tspan><tspan class="art-green">"Hello"</tspan><tspan class="art-ink">);</tspan></text>
+              <text class="art-ink" x="72" y="133">}</text>
+              <circle class="art-question" cx="270" cy="137" r="21"/>
+              <text class="art-question-text" x="270" y="145" text-anchor="middle">?</text>
+            </g>
+          </svg>
+          <h1>How well do you<br>know your code?</h1>
+          <p class="home-description">Read a snippet. Guess the language.<br>Discover its syntax.</p>
+          <a class="primary action home-start" href="#play">Start hunting <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <p class="home-note">No pressure. Just code.</p>
         </div>
-        <section class="panel instructions">
-          <h2>How to play</h2>
-          <ol>
-            <li>Choose a coding topic.</li>
-            <li>Read the code and type a language name or abbreviation.</li>
-            <li>Need help? Reveal four choices with a hint.</li>
-            <li>Discover the answer and its explanation.</li>
-          </ol>
-        </section>
       </section>
       <section id="play" class="page" hidden>
         <div id="chooser">
@@ -99,10 +115,19 @@
           <p>A free, lightweight educational game for recognizing programming languages, markup, styles and query syntax.</p>
           <dl class="details">
             <div><dt>Question bank</dt><dd id="about-count">Loading…</dd></div>
-            <div><dt>Version</dt><dd>0.2.1</dd></div>
+            <div><dt>Version</dt><dd>0.3.0</dd></div>
             <div><dt>Technology</dt><dd>HTML, CSS, JavaScript, JSON</dd></div>
             <div><dt>Hosting</dt><dd>GitHub Pages compatible</dd></div>
           </dl>
+          <details class="how-to">
+            <summary>How to play</summary>
+            <ol>
+              <li>Choose a coding topic in Learn &amp; Play.</li>
+              <li>Read the code and type a language name or abbreviation.</li>
+              <li>Request a hint if you need four choices.</li>
+              <li>Submit your guess and read the explanation.</li>
+            </ol>
+          </details>
           <a class="text-link" href="https://github.com/ayushcmd/lang-hunt">GitHub repository ↗</a>
           <a class="text-link" href="https://github.com/ayushcmd/lang-hunt/issues">Feedback and bug reports ↗</a>
         </section>
