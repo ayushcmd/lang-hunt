@@ -28,6 +28,7 @@ function shuffle(items) {
 function route() {
   const page = location.hash.slice(1);
   const active = ["home","play","settings"].includes(page) ? page : "home";
+  document.documentElement.dataset.page = active;
   for(const id of ["home","play","settings"]) $(id).hidden = id !== active;
   for(const link of document.querySelectorAll("nav [data-page]")) {
     if(link.dataset.page===active) link.setAttribute("aria-current","page");
@@ -78,7 +79,6 @@ async function initialize() {
     }));
     bank=banks.flat();
     const count=new Set(bank.map(q=>q.language)).size;
-    $("home-count").textContent=bank.length+" snippets · "+count+" languages & syntaxes · "+topics.length+" topics";
     $("about-count").textContent=bank.length+" snippets / "+count+" languages & syntaxes";
     $("status").hidden=true;
     $("topic-menu").hidden=false;
