@@ -248,3 +248,31 @@ html {scroll-padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
   .home-hero h1 {font-size:1.65rem}
   .home-description {font-size:.8rem}
 }
+
+/* Random Play uses the existing theme and keeps Home's hero unchanged. */
+.random-card {
+  width:min(100%,480px);
+  margin:clamp(20px,5vh,44px) auto 0;
+  padding:clamp(18px,5vw,26px);
+  border:1px solid var(--border);
+  border-radius:24px;
+  background:var(--surface);
+}
+.random-header {display:flex;align-items:center;gap:14px}
+.random-icon {
+  display:grid;place-items:center;flex:none;width:48px;height:48px;
+  border-radius:50%;background:#f0e8f7;color:#79449b;
+}
+:root[data-theme="dark"] .random-icon {background:#30263f;color:var(--purple)}
+.random-header h2 {font-size:1.15rem;margin:0 0 4px}
+.random-header p {margin:0;font-size:.78rem}
+.random-description {color:var(--muted);margin:20px 0 16px;font-size:.86rem}
+.random-start {
+  width:100%;display:flex;align-items:center;justify-content:center;gap:10px;
+  border:1px solid var(--purple);border-radius:999px;color:var(--purple);
+  background:transparent;font-weight:700;min-height:48px;
+}
+.random-start svg {width:18px;height:18px;flex:none}
+@media(hover:hover) {.random-start:hover:not(:disabled) {background:var(--selected)}}
+#random-status {margin:12px 0 0;text-align:center}
+.home-signature {margin:32px 0 12px;color:var(--muted);text-align:center;font-size:.75rem}

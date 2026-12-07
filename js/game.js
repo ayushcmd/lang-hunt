@@ -16,6 +16,7 @@ const topics = [
 ];
 const $ = id => document.getElementById(id);
 let bank = [], questions = [], index = 0, correct = 0, currentTopic = "all";
+let mode = "topic", randomDeck = [], randomRound = 0, lastRandomId = null;
 const normalize = value => value.trim().toLowerCase().replace(/\s+/g," ");
 function shuffle(items) {
   const result = [...items];
@@ -83,10 +84,14 @@ async function initialize() {
     $("status").hidden=true;
     $("topic-menu").hidden=false;
     renderTopics();
+    $("random-start").disabled=false;
+    $("random-status").hidden=true;
   } catch(error) {
     console.error(error);
     $("status").textContent="Could not load questions. Please refresh the page.";
     $("about-count").textContent="Unavailable";
+    $("random-start").disabled=true;
+    $("random-status").textContent="Could not load questions. Please refresh the page.";
   }
 }
 function filtered(topic) {
@@ -115,12 +120,14 @@ $("category-filter").addEventListener("change",renderTopics);
 function start(topic) {
   const selected=filtered(topic);
   if(!selected.length) return;
+  mode="topic";
   currentTopic=topic;
   // Preserve high-level → systems → development order; randomize inside each group.
   questions=groups.flatMap(group=>shuffle(selected.filter(q=>q.group===group.id)));
   index=0;
   correct=0;
   $("session-title").textContent=topics.find(t=>t.id===topic)?.title||"All topics";
+  $("back-topics").textContent="← All topics";
   $("chooser").hidden=true;
   $("session").hidden=false;
   $("finished").hidden=true;
@@ -128,19 +135,68 @@ function start(topic) {
   render();
   $("answer").focus();
 }
-function showTopics() {
+// Keep one shuffled deck for this page visit, even when switching topics.
+function takeRandomQuestion() {
+  if (!randomDeck.length) {
+    randomDeck=shuffle(bank);
+    const end=randomDeck.length-1;
+    // Avoid repeating the final card immediately at the cycle boundary.
+    if(end>0 && randomDeck[end].id===lastRandomId) {
+      [randomDeck[0],randomDeck[end]]=[randomDeck[end],randomDeck[0]];
+    }
+  }
+  const q=randomDeck.pop();
+  if(q) lastRandomId=q.id;
+  return q;
+}
+function startRandom() {
+  if(!bank.length) return;
+  mode="random";
+  randomRound=1;
+  index=0;
+  correct=0;
+  questions=[takeRandomQuestion()];
+  $("session-title").textContent="Random Play";
+  $("back-topics").textContent="← Back to Home";
+  $("chooser").hidden=true;
+  $("session").hidden=false;
+  $("finished").hidden=true;
+  $("round").hidden=false;
+  location.hash="play";
+  route();
+  render();
+  $("answer").focus();
+}
+function showTopics(focus=true) {
+  mode="topic";
   $("session").hidden=true;
   $("chooser").hidden=false;
   renderTopics();
-  $("category-filter").focus();
+  if(focus && !$("topic-menu").hidden) $("category-filter").focus();
 }
-$("back-topics").addEventListener("click",showTopics);
-$("choose-another").addEventListener("click",showTopics);
+$("random-start").addEventListener("click",startRandom);
+$("home-start").addEventListener("click",event=>{
+  event.preventDefault();
+  showTopics(false);
+  location.hash="play";
+  route();
+  if(!$("topic-menu").hidden) $("category-filter").focus();
+});
+$("back-topics").addEventListener("click",()=>{
+  if(mode==="random") {
+    showTopics(false);
+    location.hash="home";
+    route();
+    $("random-start").focus();
+  } else showTopics();
+});
+$("choose-another").addEventListener("click",()=>showTopics());
 function render() {
   const q=questions[index];
-  $("category").textContent=q.category;
-  $("progress").textContent=(index+1)+" / "+questions.length;
-  $("bar").style.width=((index+1)/questions.length*100)+"%";
+  $("category").textContent=mode==="random"?"Mixed topics":q.category;
+  $("progress").textContent=mode==="random"?"Question "+randomRound:(index+1)+" / "+questions.length;
+  $("round-track").hidden=mode==="random";
+  $("bar").style.width=mode==="random"?"0%":((index+1)/questions.length*100)+"%";
   $("snippet").textContent=q.code;
   $("answer").value="";
   $("guess-form").hidden=false;
@@ -190,11 +246,19 @@ $("guess-form").addEventListener("submit",event=>{
   $("result").className=isCorrect?"correct":"incorrect";
   $("language").textContent="Language: "+q.language;
   $("explanation").textContent=q.explanation;
-  $("next").textContent=index+1===questions.length?"See results":"Next question";
+  $("next").textContent=mode!=="random"&&index+1===questions.length?"See results":"Next question";
   $("next").focus();
 });
 $("next").addEventListener("click",()=>{
   if($("feedback").hidden||$("round").hidden) return;
+  if(mode==="random") {
+    questions=[takeRandomQuestion()];
+    randomRound++;
+    index=0;
+    render();
+    $("answer").focus();
+    return;
+  }
   index++;
   if(index>=questions.length) {
     $("round").hidden=true;

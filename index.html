@@ -7,8 +7,8 @@
   <meta name="description" content="Guess the programming language and learn its syntax through short code puzzles.">
   <title>Lang Hunt — Guess the language</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=0.3.1">
-  <script src="js/game.js?v=0.3.1" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=0.4.0">
+  <script src="js/game.js?v=0.4.0" defer></script>
 </head>
 <body>
   <div class="app">
@@ -46,9 +46,22 @@
           </svg>
           <h1>How well do you<br>know your code?</h1>
           <p class="home-description">Read a snippet. Guess the language.<br>Discover its syntax.</p>
-          <a class="primary action home-start" href="#play">Start hunting <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a id="home-start" class="primary action home-start" href="#play">Start hunting <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
           <p class="home-note">No pressure. Just code.</p>
         </div>
+        <section class="random-card" aria-labelledby="random-heading">
+          <div class="random-header">
+            <span class="random-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 6h3c4 0 6 12 10 12h5m-4-4 4 4-4 4M3 18h3c1.5 0 2.7-1.7 3.8-4M14 8c.7-1.2 1.4-2 3-2h4m-4-4 4 4-4 4"/></svg></span>
+            <div>
+              <h2 id="random-heading">Random Play</h2>
+              <p class="muted">Any language. Any topic.</p>
+            </div>
+          </div>
+          <p class="random-description">A surprise code snippet every round.</p>
+          <button id="random-start" class="random-start" type="button" disabled>Surprise me <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          <p id="random-status" class="muted small" role="status">Loading questions…</p>
+        </section>
+        <p class="home-signature">Made for curious developers.</p>
       </section>
       <section id="play" class="page" hidden>
         <div id="chooser">
@@ -72,7 +85,7 @@
             <h1 id="session-title"></h1>
             <div id="round">
               <div class="meta"><span id="category"></span><span id="progress"></span></div>
-              <div class="track" aria-hidden="true"><div id="bar"></div></div>
+              <div id="round-track" class="track" aria-hidden="true"><div id="bar"></div></div>
               <pre><code id="snippet"></code></pre>
               <form id="guess-form" autocomplete="off">
                 <label for="answer">Which language is this?</label>
@@ -115,14 +128,14 @@
           <p>A free, lightweight educational game for recognizing programming languages, markup, styles and query syntax.</p>
           <dl class="details">
             <div><dt>Question bank</dt><dd id="about-count">Loading…</dd></div>
-            <div><dt>Version</dt><dd>0.3.1</dd></div>
+            <div><dt>Version</dt><dd>0.4.0</dd></div>
             <div><dt>Technology</dt><dd>HTML, CSS, JavaScript, JSON</dd></div>
             <div><dt>Hosting</dt><dd>GitHub Pages compatible</dd></div>
           </dl>
           <details class="how-to">
             <summary>How to play</summary>
             <ol>
-              <li>Choose a coding topic in Learn &amp; Play.</li>
+              <li>Choose a coding topic in Learn &amp; Play, or try Random Play from Home.</li>
               <li>Read the code and type a language name or abbreviation.</li>
               <li>Request a hint if you need four choices.</li>
               <li>Submit your guess and read the explanation.</li>
